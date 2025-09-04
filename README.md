@@ -15,6 +15,7 @@ The assistant enables **conversational product search** using semantic similarit
 - 🔒 Environment variable configuration with `.env`. 
 
 ---
+```bash
 conversational_product_search/
 │── app/
 │ ├── main.py # FastAPI entrypoint
