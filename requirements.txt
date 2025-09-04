@@ -1,0 +1,10 @@
+langchain
+langchain-openai
+langchain_community
+openai
+python-dotenv
+fastapi
+uvicorn
+faiss-cpu
+mysql-connector-python
+sqlalchemy

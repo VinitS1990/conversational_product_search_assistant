@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+
+# Environment variables
+.env
+
+# Other IDE stuff
+.vscode/
+.idea/
+
+# Ignore FAISS index files
+faiss_index/
+
+.DS_Store
